@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Libreta de créditos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Pantalla de acceso -->
+  <div id="login">
+    <div class="hoja">
+      <h1>Libreta de créditos</h1>
+      <p>El fiado del barrio, con las cuentas claras para el negocio y para el vecino.</p>
+    </div>
+
+    <div class="acceso">
+      <form id="fl">
+        <h2>Ingresar</h2>
+
+        <div>
+          <label for="lu" data-ayuda-para="usuario">Usuario</label>
+          <input id="lu" autocomplete="username" required>
+        </div>
+
+        <div>
+          <label for="lp" data-ayuda-para="password">Contraseña</label>
+          <input id="lp" type="password" autocomplete="current-password" required>
+        </div>
+
+        <button class="btn">Ingresar</button>
+        <p class="err" id="le" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Aplicación (se muestra al iniciar sesión) -->
+  <div id="app" hidden>
+    <aside>
+      <h2>Libreta</h2>
+      <small id="who"></small>
+      <nav id="nav"></nav>
+      <button class="btn sec btn-salir" id="out">Cerrar sesión</button>
+    </aside>
+
+    <main id="main"></main>
+  </div>
+
+  <!-- Formulario modal reutilizable -->
+  <dialog id="dlg">
+    <form id="frm"></form>
+  </dialog>
+
+  <dialog id="dlg2">
+    <form id="frm2"></form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+
+  <!-- Scripts (el orden importa) -->
+  <script src="js/calculos.js"></script>  <!-- algoritmos matemáticos (compartidos con el servidor) -->
+  <script src="js/formato.js"></script>   <!-- formato de dinero, fechas y texto -->
+  <script src="js/ayuda.js"></script>     <!-- botones «?» y textos de ayuda -->
+  <script src="js/api.js"></script>       <!-- comunicación con el servidor y sesión -->
+  <script src="js/entidades.js"></script> <!-- definición de tablas y formularios -->
+  <script src="js/vistas.js"></script>    <!-- listados, formularios y ficha del cliente -->
+  <script src="js/planes.js"></script>    <!-- plan de pagos, reporte de deuda y registro de pagos -->
+  <script src="js/app.js"></script>       <!-- login, navegación y arranque -->
+</body>
+
+</html>

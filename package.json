@@ -1,0 +1,18 @@
+{
+  "name": "libreta-creditos",
+  "version": "1.0.0",
+  "description": "Libreta de créditos para negocios de barrio (SI642): login, tiendas, productos, clientes, compras, plan de pagos y reporte de deuda",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "pdfkit": "^0.20.2"
+  }
+}
